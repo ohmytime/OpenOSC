@@ -1382,7 +1382,7 @@
         "controls_view": "视图",
         "controls_history": "历史",
         "controls_fft": "FFT",
-        "controls_waterfall": "时频图",
+        "controls_waterfall": "瀑布图",
         "controls_counter": "频率计",
         "controls_section": "分组",
         "controls_trace": "波形",
